@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1125,
+  "structure": "umbrella",
+  "slug": "electriciansouthbrisbane-103",
+  "project": "electrical-services-south-brisbane-planning-guide-4a202e90ed2d6",
+  "parent_t1_ref": "electriciansouthbrisbane-151",
+  "node_role": "feeder",
+  "money_target": "electriciansouthbrisbane.au",
+  "primary_kw": "electrical services south brisbane planning guide",
+  "intended_url": "https://sitesau.github.io/electriciansouthbrisbane-103/",
+  "tier": "T2",
+  "writeback_nonce": "b8ba2c45c2a54485",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/electrical-services-south-brisbane-aaf364c43b3c1ea74fefe893c508/",
+      "anchor": "the electrical services south brisbane overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
